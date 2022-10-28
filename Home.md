@@ -1,0 +1,2 @@
+Welcome to the Eventisa wiki!
+Eventisa is an android application that will help you to find data related to various events. Anybody can sell tickets for their event through this app. Our next target is doing live streaming through the app. because everybody cannot attend Ashes, Artcell, Nagar Baul, and various bands' shows and concerts. They can watch the show spending a few amount of money if they don't get tickets. We, the Eventisa team, are working on it. Pray for us. We will come soon. 
